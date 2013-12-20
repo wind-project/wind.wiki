@@ -1,7 +1,6 @@
-
-* WiND has a sample folder named **config-sample/**. In this folder there are the basic configuration properties needed.
-* First, you must copy the folder **config-sample/** to **config/** located in the main project folder.
-* Below is a list with the contents of **config/** folder and their explanation.
+* WiND has a sample folder named `config-sample/`. In this folder there are the basic configuration properties needed.
+* First, you must copy the folder `config-sample/` to `config/` located in the main project folder.
+* Below is a list with the contents of `config/` folder and their explanation.
 
 ### config/config.php
 
@@ -51,9 +50,9 @@ You can set the place of the smarty class. If the Smarty library does not exist 
 
 #### HTML Templates
 This section defines the templates properties configuration.
- * **path**: The path that contains all the templates available. Each template must be in this folder inside a subdirectory.
- * **compiled**_path: The path that contains all the compiled files. It is recommended that you use a path outside the project main directory (for example you can use: **/tmp/wind/**). Don't forget to create the directory and properly configure the read-write permissions for this folder.
- * **default**: The name of the default template used by the project, if no other has been selected by the user.
+ * `path` - The path that contains all the templates available. Each template must be in this folder inside a subdirectory.
+ * `compiled_path` - The path that contains all the compiled files. It is recommended that you use a path outside the project main directory (for example you can use: `/tmp/wind/`). Don't forget to create the directory and properly configure the read-write permissions for this folder.
+ * `default` - The name of the default template used by the project, if no other has been selected by the user.
 ```php
 'templates' => array(
 	'path' => ROOT_PATH.'templates/',
@@ -63,8 +62,8 @@ This section defines the templates properties configuration.
 ```
 #### Languages
 This section defines the language configuration.
- * **default**: The name of the default language used by the project, if no other has been selected by the user.
- * **enabled**: Array with the languages available in the project pages. Notice that the language files must exist in the globals/language/ directory.
+ * `default` - The name of the default language used by the project, if no other has been selected by the user.
+ * `enabled` - Array with the languages available in the project pages. Notice that the language files must exist in the globals/language/ directory.
 ```php
 'language' => array(
 	'default' => 'greek',
@@ -84,10 +83,10 @@ You can set the maximun rows displayed per page into tables.
 
 #### DNS System
 This section defines the dns zones configuration.
- * **root_zone**: The top level domain that your network uses.
- * **ns_zone**: The ns subdomain where all nameservers will be placed.
- * **reverse_zone**: The reverse zone. Propably nothing to set here.
- * **forward_zone_schema** & **reverse_zone_schema**: The schemas used by project to generate the zone files. Be aware to set the read-write properties in the files, so that you can edit them via the administrator panel.
+ * `root_zone` - The top level domain that your network uses.
+ * `ns_zone` - The ns subdomain where all nameservers will be placed.
+ * `reverse_zone` - The reverse zone. Propably nothing to set here.
+ * `forward_zone_schema` & `reverse_zone_schema` - The schemas used by project to generate the zone files. Be aware to set the read-write properties in the files, so that you can edit them via the administrator panel.
 ```php
 'dns' => array(
 	'root_zone' => 'yourdomain',
@@ -100,7 +99,7 @@ This section defines the dns zones configuration.
 
 #### User Photos
 Some folders used by the project.
- * **photos**: The project stores in this folder all the photos provided by the users. Be aware to set the read-write property in the folder, so that the project can have full access.
+ * `photos` - The project stores in this folder all the photos provided by the users. Be aware to set the read-write property in the folder, so that the project can have full access.
 ```php
 'folders' => array(
 	'photos' => ROOT_PATH.'files/photos/'
@@ -109,9 +108,9 @@ Some folders used by the project.
 
 #### Mailing System
 This section defines the mail properties.
- * **smtp** & **smtp_port**: Smtp server and port used by the project to send mails. Notice that this is only for Windows servers. GNU/Linux servers must setup their local mail server (eg. exim).
- * **from**: The from e-mail field for all outgoing e-mails.
- * **from_name**: The name displayed in all outgoing e-mails.
+ * `smtp` & `smtp_port` - Smtp server and port used by the project to send mails. Notice that this is only for Windows servers. GNU/Linux servers must setup their local mail server (eg. exim).
+ * `from` - The from e-mail field for all outgoing e-mails.
+ * `from_name` - The name displayed in all outgoing e-mails.
 ```php
 'mail' => array(
 	'smtp' => '', // if not set default used from php.ini file
@@ -136,7 +135,7 @@ Currently only SRTM3 files are supported. You MUST download SRMT3 files ONLY. Fo
 
 #### Map
 This section setups Mapping functionality
- * **bounds**: Set the bound of your area that displayed by Maps. All bounds are in decimal format (ex. 37.1234567).
+ * `bounds` - Set the bound of your area that displayed by Maps. All bounds are in decimal format (ex. 37.1234567).
 ```php
 'gmap' => array(
 	'bounds' => array(
@@ -160,7 +159,7 @@ Where LANGUAGE replace with the language you want to overwrite values for.
 You can create these files if you want to overwrite some language values to perfectly customize your site. For example you will probably need to change the 'site_title' or the email contents without touching the original language files. In this way, the updates will be a piece of cake. :-)
 
 ### config/startup.html
-Create a file named startup.html into **config/** folder. You can place any information in (X)HTML format. This page will be displayed in the first page of the project.
+Create a file named startup.html into `config/` folder. You can place any information in (X)HTML format. This page will be displayed in the first page of the project.
 
 ### config/mylogo.png
-Create a file named mylogo.png into **config/** folder. This logo will be displayed by the selected template in the appropriate place (if it is supported).
+Create a file named mylogo.png into `config/` folder. This logo will be displayed by the selected template in the appropriate place (if it is supported).
