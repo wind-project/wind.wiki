@@ -7,6 +7,7 @@
 * **sque** : Konstantinos Paliouras \<sque [@] tolabaki.gr\> - _Developer_
 * **acinonyx** : Vasilis Tsiligiannis \<acinonyx [@] openwrt.gr\> - _Developer_
 * **paravoid** : Faidon Liambotis \<faidon [@] cube.gr\> - Whoind
+* **ysam** : Yiannis Samouhos \<ysamouhos [@] gmail.com\> - _Developer_
 * Eddy Kikkert \<ed [@] kikkert-online.nl\> - Dutch translation
 
 
