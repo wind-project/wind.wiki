@@ -15,5 +15,6 @@ There are many working installations by communities that currently use WiND:
  * [Evia Wireless Network](http://wind.eviawifi.net/)
  * [WANA](http://www.wana.gr/wind/) - Wireless Amateur Network of Amaliada
  * [Sarantaporo.gr](http://wind.sarantaporo.gr/) - Sarantaporo.gr Wireless Community Networks
+ * [CTWUG](http://wind.ctwug.za.net/) - Cape Town Wireless User Group (Cape Town, South Africa)
 
 If you cannot find your installation here, please add it!
